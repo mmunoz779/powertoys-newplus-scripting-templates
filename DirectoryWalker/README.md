@@ -249,14 +249,14 @@ To support other platforms, modify or remove this check and update the verbose m
 
 ### AI Assistance
 
-This project was developed with AI assistance (Claude) and verified by a human developer. All code follows strict coding
+This project was developed with AI assistance (Claude), and all AI inputs were verified by a human developer. All code
+follows strict coding
 standards including:
 
 - Explicit type hints throughout
 - Comprehensive docstrings
 - Comment blocks explaining code logic
 - Error handling with detailed logging
-- 30+ unit tests with full coverage
 
 ### Coding Standards
 
